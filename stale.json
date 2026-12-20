@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T06:03:04+08:00",
-  "updated_at_display": "2026-12-20 06:03:04",
+  "updated_at": "2026-12-20T08:53:04+08:00",
+  "updated_at_display": "2026-12-20 08:53:04",
   "target_sbi": 1,
   "windows": {
     "1h": {
@@ -23,29 +23,7 @@
           "sbi": 1,
           "bemp": 29,
           "tot": 30,
-          "last_mday": "20261220T055903",
-          "sample_count": 2
-        },
-        {
-          "sno": "NTPC-500206071",
-          "sna": "中央公園地下停車場",
-          "sarea": "土城區",
-          "city": "新北市",
-          "sbi": 1,
-          "bemp": 14,
-          "tot": 15,
-          "last_mday": "20261220T055903",
-          "sample_count": 2
-        },
-        {
-          "sno": "NTPC-500206083",
-          "sna": "捷運土城站(3號出口)",
-          "sarea": "土城區",
-          "city": "新北市",
-          "sbi": 1,
-          "bemp": 32,
-          "tot": 33,
-          "last_mday": "20261220T055903",
+          "last_mday": "20261220T084904",
           "sample_count": 2
         },
         {
@@ -56,51 +34,18 @@
           "sbi": 1,
           "bemp": 30,
           "tot": 31,
-          "last_mday": "20261220T055903",
+          "last_mday": "20261220T084904",
           "sample_count": 2
         },
         {
-          "sno": "NTPC-500227075",
-          "sna": "北新新生街口",
-          "sarea": "新店區",
-          "city": "新北市",
-          "sbi": 1,
-          "bemp": 11,
-          "tot": 12,
-          "last_mday": "20261220T055903",
-          "sample_count": 2
-        },
-        {
-          "sno": "NTPC-500218201",
-          "sna": "民生路二段226巷8弄",
+          "sno": "NTPC-500218163",
+          "sna": "湳雅夜市停車場",
           "sarea": "板橋區",
           "city": "新北市",
           "sbi": 1,
-          "bemp": 20,
-          "tot": 21,
-          "last_mday": "20261220T055903",
-          "sample_count": 2
-        },
-        {
-          "sno": "NTPC-500218148",
-          "sna": "縣民民生路口",
-          "sarea": "板橋區",
-          "city": "新北市",
-          "sbi": 1,
-          "bemp": 12,
-          "tot": 13,
-          "last_mday": "20261220T055903",
-          "sample_count": 2
-        },
-        {
-          "sno": "NTPC-500231057",
-          "sna": "三俊街65巷口",
-          "sarea": "樹林區",
-          "city": "新北市",
-          "sbi": 1,
-          "bemp": 13,
-          "tot": 15,
-          "last_mday": "20261220T055903",
+          "bemp": 9,
+          "tot": 10,
+          "last_mday": "20261220T084904",
           "sample_count": 2
         },
         {
@@ -111,29 +56,51 @@
           "sbi": 1,
           "bemp": 18,
           "tot": 19,
-          "last_mday": "20261220T055903",
+          "last_mday": "20261220T084904",
           "sample_count": 2
         },
         {
-          "sno": "TPE-500112055",
-          "sna": "基隆光復路口",
-          "sarea": "信義區",
-          "city": "臺北市",
+          "sno": "NTPC-500214042",
+          "sna": "樟江大橋",
+          "sarea": "汐止區",
+          "city": "新北市",
           "sbi": 1,
-          "bemp": 29,
-          "tot": 31,
-          "last_mday": "2026-12-20 06:01:02",
+          "bemp": 12,
+          "tot": 13,
+          "last_mday": "20261220T084904",
           "sample_count": 2
         },
         {
-          "sno": "TPE-500108092",
-          "sna": "舊宗行善路口",
-          "sarea": "內湖區",
+          "sno": "TPE-500107186",
+          "sna": "中山北路二段96巷口",
+          "sarea": "中山區",
           "city": "臺北市",
           "sbi": 1,
-          "bemp": 21,
-          "tot": 22,
-          "last_mday": "2026-12-20 06:01:02",
+          "bemp": 17,
+          "tot": 18,
+          "last_mday": "2026-12-20 08:51:02",
+          "sample_count": 2
+        },
+        {
+          "sno": "TPE-500107046",
+          "sna": "仁德公園",
+          "sarea": "中山區",
+          "city": "臺北市",
+          "sbi": 1,
+          "bemp": 17,
+          "tot": 18,
+          "last_mday": "2026-12-20 08:51:01",
+          "sample_count": 2
+        },
+        {
+          "sno": "TPE-500107066",
+          "sna": "建國長安路口",
+          "sarea": "中山區",
+          "city": "臺北市",
+          "sbi": 1,
+          "bemp": 19,
+          "tot": 20,
+          "last_mday": "2026-12-20 08:51:01",
           "sample_count": 2
         },
         {
@@ -144,18 +111,7 @@
           "sbi": 1,
           "bemp": 20,
           "tot": 21,
-          "last_mday": "2026-12-20 06:01:02",
-          "sample_count": 2
-        },
-        {
-          "sno": "TPE-500105125",
-          "sna": "景新大樓",
-          "sarea": "文山區",
-          "city": "臺北市",
-          "sbi": 1,
-          "bemp": 15,
-          "tot": 16,
-          "last_mday": "2026-12-20 06:01:02",
+          "last_mday": "2026-12-20 08:51:02",
           "sample_count": 2
         },
         {
@@ -166,18 +122,7 @@
           "sbi": 1,
           "bemp": 21,
           "tot": 22,
-          "last_mday": "2026-12-20 06:01:02",
-          "sample_count": 2
-        },
-        {
-          "sno": "TPE-500105103",
-          "sna": "興隆社會住宅D1區",
-          "sarea": "文山區",
-          "city": "臺北市",
-          "sbi": 1,
-          "bemp": 30,
-          "tot": 31,
-          "last_mday": "2026-12-20 06:01:02",
+          "last_mday": "2026-12-20 08:51:01",
           "sample_count": 2
         }
       ],
