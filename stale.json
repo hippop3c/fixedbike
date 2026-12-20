@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T08:53:04+08:00",
-  "updated_at_display": "2026-12-20 08:53:04",
+  "updated_at": "2026-12-20T14:12:29+08:00",
+  "updated_at_display": "2026-12-20 14:12:29",
   "target_sbi": 1,
   "windows": {
     "1h": {
@@ -14,119 +14,9 @@
       "note": "樣本數不足，無法判斷"
     },
     "4h": {
-      "stations": [
-        {
-          "sno": "NTPC-500203051",
-          "sna": "藍天大樓",
-          "sarea": "三重區",
-          "city": "新北市",
-          "sbi": 1,
-          "bemp": 29,
-          "tot": 30,
-          "last_mday": "20261220T084904",
-          "sample_count": 2
-        },
-        {
-          "sno": "NTPC-500206095",
-          "sna": "明德青和街口",
-          "sarea": "土城區",
-          "city": "新北市",
-          "sbi": 1,
-          "bemp": 30,
-          "tot": 31,
-          "last_mday": "20261220T084904",
-          "sample_count": 2
-        },
-        {
-          "sno": "NTPC-500218163",
-          "sna": "湳雅夜市停車場",
-          "sarea": "板橋區",
-          "city": "新北市",
-          "sbi": 1,
-          "bemp": 9,
-          "tot": 10,
-          "last_mday": "20261220T084904",
-          "sample_count": 2
-        },
-        {
-          "sno": "NTPC-500214082",
-          "sna": "下街福德宮",
-          "sarea": "汐止區",
-          "city": "新北市",
-          "sbi": 1,
-          "bemp": 18,
-          "tot": 19,
-          "last_mday": "20261220T084904",
-          "sample_count": 2
-        },
-        {
-          "sno": "NTPC-500214042",
-          "sna": "樟江大橋",
-          "sarea": "汐止區",
-          "city": "新北市",
-          "sbi": 1,
-          "bemp": 12,
-          "tot": 13,
-          "last_mday": "20261220T084904",
-          "sample_count": 2
-        },
-        {
-          "sno": "TPE-500107186",
-          "sna": "中山北路二段96巷口",
-          "sarea": "中山區",
-          "city": "臺北市",
-          "sbi": 1,
-          "bemp": 17,
-          "tot": 18,
-          "last_mday": "2026-12-20 08:51:02",
-          "sample_count": 2
-        },
-        {
-          "sno": "TPE-500107046",
-          "sna": "仁德公園",
-          "sarea": "中山區",
-          "city": "臺北市",
-          "sbi": 1,
-          "bemp": 17,
-          "tot": 18,
-          "last_mday": "2026-12-20 08:51:01",
-          "sample_count": 2
-        },
-        {
-          "sno": "TPE-500107066",
-          "sna": "建國長安路口",
-          "sarea": "中山區",
-          "city": "臺北市",
-          "sbi": 1,
-          "bemp": 19,
-          "tot": 20,
-          "last_mday": "2026-12-20 08:51:01",
-          "sample_count": 2
-        },
-        {
-          "sno": "TPE-500109094",
-          "sna": "立功街55巷口",
-          "sarea": "北投區",
-          "city": "臺北市",
-          "sbi": 1,
-          "bemp": 20,
-          "tot": 21,
-          "last_mday": "2026-12-20 08:51:02",
-          "sample_count": 2
-        },
-        {
-          "sno": "TPE-500105045",
-          "sna": "秀明路一段129巷口",
-          "sarea": "文山區",
-          "city": "臺北市",
-          "sbi": 1,
-          "bemp": 21,
-          "tot": 22,
-          "last_mday": "2026-12-20 08:51:01",
-          "sample_count": 2
-        }
-      ],
-      "sample_count": 2
+      "stations": [],
+      "sample_count": 1,
+      "note": "樣本數不足，無法判斷"
     }
   }
 }
