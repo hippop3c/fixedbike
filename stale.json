@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T07:58:55+08:00",
-  "updated_at_display": "2026-12-21 07:58:55",
+  "updated_at": "2026-12-21T13:24:43+08:00",
+  "updated_at_display": "2026-12-21 13:24:43",
   "target_sbi": 1,
   "windows": {
     "1h": {
@@ -14,64 +14,9 @@
       "note": "樣本數不足，無法判斷"
     },
     "4h": {
-      "stations": [
-        {
-          "sno": "NTPC-500229125",
-          "sna": "台水新莊服務所",
-          "sarea": "新莊區",
-          "city": "新北市",
-          "sbi": 1,
-          "bemp": 35,
-          "tot": 36,
-          "last_mday": "20261221T075403",
-          "sample_count": 2
-        },
-        {
-          "sno": "NTPC-500218193",
-          "sna": "府中汽車停車場",
-          "sarea": "板橋區",
-          "city": "新北市",
-          "sbi": 1,
-          "bemp": 27,
-          "tot": 28,
-          "last_mday": "20261221T075403",
-          "sample_count": 2
-        },
-        {
-          "sno": "TPE-500107131",
-          "sna": "新生長春路口(東北側)",
-          "sarea": "中山區",
-          "city": "臺北市",
-          "sbi": 1,
-          "bemp": 18,
-          "tot": 19,
-          "last_mday": "2026-12-21 07:57:02",
-          "sample_count": 2
-        },
-        {
-          "sno": "TPE-500109100",
-          "sna": "華碩立功大樓",
-          "sarea": "北投區",
-          "city": "臺北市",
-          "sbi": 1,
-          "bemp": 13,
-          "tot": 15,
-          "last_mday": "2026-12-21 07:57:02",
-          "sample_count": 2
-        },
-        {
-          "sno": "TPE-500105066",
-          "sna": "景美污水抽水站",
-          "sarea": "文山區",
-          "city": "臺北市",
-          "sbi": 1,
-          "bemp": 14,
-          "tot": 15,
-          "last_mday": "2026-12-21 07:57:02",
-          "sample_count": 2
-        }
-      ],
-      "sample_count": 2
+      "stations": [],
+      "sample_count": 1,
+      "note": "樣本數不足，無法判斷"
     }
   }
 }
